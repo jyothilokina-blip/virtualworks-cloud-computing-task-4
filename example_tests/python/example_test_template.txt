@@ -1,0 +1,30 @@
+# Put this file in a folder called tests/ next to app.py, then run: pytest
+# These tests do not need a database.
+import os
+import sys
+
+import pytest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # so "import app" works from tests/
+
+from app import app
+
+
+def test_health_returns_ok():
+    client = app.test_client()
+    response = client.get("/health")
+    assert response.status_code == 200
+    assert response.get_data(as_text=True) == "ok"
+
+
+# Remove the @pytest.mark.skip line when you write each test.
+@pytest.mark.skip(reason="TODO: write this test")
+def test_unknown_page_returns_404():
+    # TODO: request a page that does not exist and check the status code
+    pass
+
+
+@pytest.mark.skip(reason="TODO: write this test")
+def test_home_page_works_without_database():
+    # TODO: with no database running, the home page should still answer (status 200) and say so
+    pass

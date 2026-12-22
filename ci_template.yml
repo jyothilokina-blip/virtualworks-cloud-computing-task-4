@@ -1,0 +1,29 @@
+# GitHub Actions template. Save it as .github/workflows/ci.yml in your repository, then replace the TODOs.
+# Use the newest major version shown on each action's page (for example actions/checkout@v5).
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v5
+
+      # TODO: set up your language
+      #   Python:   uses: actions/setup-python@v6   with: python-version: "3.13"
+      #   Node.js:  uses: actions/setup-node@v5     with: node-version: 24
+
+      # TODO: install the dependencies
+      #   Python:   run: pip install -r requirements.txt pytest
+      #   Node.js:  run: npm ci
+
+      # TODO: run the tests (a failing test must fail the whole run)
+      #   Python:   run: pytest
+      #   Node.js:  run: npm test
+
+      # TODO: build the Docker image, to prove the Dockerfile still works
+      #   run: docker build -t myapp .
