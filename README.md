@@ -62,3 +62,4 @@ An intentional test failure will be introduced in a separate branch named `break
 ## Conclusion
 This project demonstrates automated testing and Docker image building using GitHub Actions.
 
+
