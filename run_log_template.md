@@ -1,14 +1,19 @@
-# Workflow runs
+﻿# Workflow Runs
 
-| Run | Branch | Result | Link to the run | What changed |
+| Run | Branch | Result | Commit | What Changed |
 |---|---|---|---|---|
-| 1 | main | | | first working workflow |
-| 2 | break-a-test | failed (on purpose) | | which test I broke and how |
-| 3 | break-a-test | passed | | the fix |
+| 1 | main | Passed | 5683e90 | Initial CI workflow, tests and Docker build |
+| 2 | break-a-test | Failed | f12b601 | Changed expected health response from ok to okay |
+| 3 | break-a-test | Passed | de09ae8 | Restored the correct expected response |
 
-What each step of the workflow does (one line each):
-- Check out the code:
-- Set up the language:
-- Install dependencies:
-- Run the tests:
-- Build the Docker image:
+## Workflow Steps
+
+- Check out the code: Retrieves the repository source code.
+- Set up the language: Configures Python 3.13.
+- Install dependencies: Installs application and testing packages.
+- Run the tests: Executes automated tests using Pytest.
+- Build the Docker image: Builds the application container image.
+
+## Conclusion
+
+The CI pipeline successfully detected an intentionally failing test. After correcting the test, GitHub Actions executed successfully.
