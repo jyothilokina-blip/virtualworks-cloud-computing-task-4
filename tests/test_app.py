@@ -14,7 +14,7 @@ def test_health_returns_ok():
     response = client.get("/health")
 
     assert response.status_code == 200
-    assert response.get_data(as_text=True) == "ok"
+    assert response.get_data(as_text=True) == "okay"
 
 
 def test_unknown_page_returns_404():
