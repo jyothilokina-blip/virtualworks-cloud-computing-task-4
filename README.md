@@ -1,4 +1,6 @@
-﻿# CI/CD Pipeline with GitHub Actions
+﻿![CI](https://github.com/jyothilokina-blip/virtualworks-cloud-computing-task-4/actions/workflows/ci.yml/badge.svg)
+
+# CI/CD Pipeline with GitHub Actions
 
 ## Project Overview
 This project demonstrates a CI/CD pipeline for a Python Flask application using GitHub Actions, Pytest and Docker.
@@ -59,3 +61,4 @@ An intentional test failure will be introduced in a separate branch named `break
 
 ## Conclusion
 This project demonstrates automated testing and Docker image building using GitHub Actions.
+
